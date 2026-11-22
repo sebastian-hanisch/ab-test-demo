@@ -155,7 +155,7 @@ if z > C.Z_A:
 else:
     st.info(
         "**Beide Arme fahren dieselbe Regel.** Es gibt nichts zu finden, die wahre Wirkung ist null. Ein "
-        "signifikantes Ergebnis ist hier ein Fehlalarm; wie oft das passiert, zeigt die Wiederholung."
+        "signifikantes Ergebnis ist hier ein Fehlalarm (Fehler 1. Art); wie oft das passiert, zeigt die Wiederholung."
     )
 
 st.markdown("---")
@@ -241,7 +241,7 @@ st.markdown(
     """
 | Annahme | Was passiert, wenn sie verletzt ist | Wer setzt an |
 |---|---|---|
-| **Der Umfang steht vorher fest** | Wer die Daten täglich ansieht und stoppt, sobald p unter 0,05 liegt, bekommt viel mehr Fehlalarme als 5 %. | Zwischenblicke und dauerndes Hinsehen |
+| **Der Umfang steht vorher fest** | Wer die Daten täglich ansieht und stoppt (Peeking), sobald p unter 0,05 liegt, bekommt viel mehr Fehlalarme als 5 %. | Zwischenblicke und dauerndes Hinsehen |
 | **Man kennt Wirkung und Streuung vorab** | Die Normalformel braucht beides; ein kleiner Pilot streut stark, und knapp signifikante Ergebnisse überschätzen die Wirkung. | Teststärke und Stichprobenumfang |
 | **Die Zuteilung lief wie geplant** | Gehen Fenster ergebnisabhängig verloren, verzerrt das den Vergleich, ohne dass der Test es merkt. | Gültigkeit der Zuteilung (A/A, Sample-Ratio-Mismatch) |
 | **Ein Test, eine Kennzahl** | Viele Kennzahlen oder Varianten erzeugen Zufallstreffer; die beste Variante wird überschätzt. | Viele Kennzahlen: Mehrfachtests und Gewinnerfluch |

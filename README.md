@@ -40,7 +40,7 @@ Alle Zahlen stehen in `tests/test_claims.py` (4 000 Wiederholungen je Zelle; Feh
 |---|---|
 | Wie groß ist der Effekt? | Sicherheitsfaktor 1,4 gegen 1,0 hebt den Servicegrad um **3,49 Prozentpunkte**. Als Fehlmenge: von 7,5 % auf 3,9 % der Nachfrage, also **47 %** weniger. |
 | Hält das 95-%-Intervall? | **Ja.** In allen 28 gemessenen Zellen (4 Sicherheitsfaktoren × 7 Umfänge von 5 bis 200 Fenstern je Arm) enthält es die Wahrheit in **94 bis 96 %** der Experimente. |
-| Schlägt der Test bei gleichen Regeln zu oft an? | **Nein.** Fehlalarmrate **4,0 bis 5,5 %** in allen sieben Umfängen. |
+| Schlägt der Test bei gleichen Regeln zu oft an? | **Nein.** Fehlalarmrate (Fehlerrate 1. Art) **4,0 bis 5,5 %** in allen sieben Umfängen. |
 | Trotz schiefer Daten? | Die Fenster-Servicegrade sind links-schief (Schiefe −0,8 bei Faktor 1,0, −2,3 bei Faktor 2,0) und an der Obergrenze gestaucht: **4,0 %** der Fenster haben einen Servicegrad von genau 100 % bei Faktor 1,0, **45,0 %** bei Faktor 2,0. Der Test hält trotzdem. |
 | Wie viele Fenster braucht man? | Normalformel und Simulation stimmen überein: Faktor 1,4 braucht **26** Fenster je Arm für 80 % Teststärke (Simulation 26), Faktor 1,2 braucht 94 (Simulation 95), Faktor 1,8 braucht 11 (Simulation 12). |
 | Und mit wenigen Fenstern? | Bei Faktor 1,2 und **10 Fenstern je Arm** meldet der Test den echten Vorteil nur in **12,6 %** der Experimente, in den übrigen 87 % steht „nicht signifikant“. Ein nicht signifikantes Ergebnis ist hier kein Beleg für Gleichheit. |
@@ -64,7 +64,7 @@ Alle Zahlen stehen in `tests/test_claims.py` (4 000 Wiederholungen je Zelle; Feh
 
 | Annahme | Was passiert, wenn sie verletzt ist | Wer setzt an |
 |---|---|---|
-| **Der Umfang steht vorher fest** | Wer täglich ansieht und stoppt, bekommt viel mehr Fehlalarme als 5 %. | Zwischenblicke und dauerndes Hinsehen |
+| **Der Umfang steht vorher fest** | Wer täglich ansieht und stoppt (Peeking), bekommt viel mehr Fehlalarme als 5 %. | Zwischenblicke und dauerndes Hinsehen |
 | **Man kennt Wirkung und Streuung vorab** | Die Normalformel braucht beides; ein kleiner Pilot streut stark. | Teststärke und Stichprobenumfang |
 | **Die Zuteilung lief wie geplant** | Ergebnisabhängiger Verlust von Fenstern verzerrt den Vergleich still. | Gültigkeit der Zuteilung (A/A, Sample-Ratio-Mismatch) |
 | **Ein Test, eine Kennzahl** | Viele Kennzahlen oder Varianten erzeugen Zufallstreffer, die beste wird überschätzt. | Viele Kennzahlen: Mehrfachtests und Gewinnerfluch |
