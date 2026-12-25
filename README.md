@@ -44,7 +44,7 @@ Alle Zahlen stehen in `tests/test_claims.py` (4 000 Wiederholungen je Zelle; Feh
 | Trotz schiefer Daten? | Die Fenster-Servicegrade sind links-schief (Schiefe −0,8 bei Faktor 1,0, −2,3 bei Faktor 2,0) und an der Obergrenze gestaucht: **4,0 %** der Fenster haben einen Servicegrad von genau 100 % bei Faktor 1,0, **45,0 %** bei Faktor 2,0. Der Test hält trotzdem. |
 | Wie viele Fenster braucht man? | Normalformel und Simulation stimmen überein: Faktor 1,4 braucht **26** Fenster je Arm für 80 % Teststärke (Simulation 26), Faktor 1,2 braucht 94 (Simulation 95), Faktor 1,8 braucht 11 (Simulation 12). |
 | Und mit wenigen Fenstern? | Bei Faktor 1,2 und **10 Fenstern je Arm** meldet der Test den echten Vorteil nur in **12,6 %** der Experimente, in den übrigen 87 % steht „nicht signifikant“. Ein nicht signifikantes Ergebnis ist hier kein Beleg für Gleichheit. |
-| Was ist mit den signifikanten? | Bei Faktor 1,2 und **5 Fenstern je Arm** schlägt der Test in 7,2 % der Fälle an, und die Schätzung ist dann im Mittel das **3,4-Fache** der wahren Wirkung. Bei 100 Fenstern je Arm ist es das 1,0-Fache. |
+| Was ist mit den signifikanten? | Bei Faktor 1,2 und **5 Fenstern je Arm** schlägt der Test in 7,2 % der Fälle an, und die Schätzung ist dann im Mittel das **3,4-Fache** der wahren Wirkung. Bei 100 Fenstern je Arm ist es bei Faktor 1,2 noch das 1,1-Fache (bei Faktor 1,8: das 1,0-Fache). |
 | Falsches Vorzeichen? | Bei echtem Effekt höchstens **0,4 %** der Experimente; bei gleichen Regeln die Hälfte der Fehlalarme (2 bis 3 %). |
 
 ## Befunde und Korrekturen gegenüber dem Plan
@@ -124,7 +124,9 @@ mit Basis und Streuung“ ein Zuhause.
 ## Bewusst nicht umgesetzt
 
 - **Mehr als zwei Regeln und mehrere Kennzahlen** (Mehrfachtests): eigenes Stück.
-- **Bayes'sche Auswertung, Bandit-Zuteilung, Zwischenblicke:** eigene Stücke der Linie.
+- **Bandit-Zuteilung, Zwischenblicke:** eigene Demos ([bandit-vs-ab-demo](https://github.com/sebastian-hanisch/bandit-vs-ab-demo),
+  [sequential-test-demo](https://github.com/sebastian-hanisch/sequential-test-demo)).
+- **Bayes'sche Auswertung:** nicht umgesetzt.
 - **Praxisdaten:** alle Nachfragen sind erzeugt.
 
 ## Lokal ausführen
